@@ -397,6 +397,8 @@ map_dfr(c("lasso", "rf"), function(m) {
   theme(legend.position = "inside", legend.position.inside = c(0.75, 0.15))
 ```
 
+I also plotted precision against recall because hemolysis is the less common outcome, and an ROC curve can look good even when many alerts are wrong. Precision shows how often an alert would be right, which matters most to the clinicians who receive it.
+
 ```{r pr-curve}
 #| fig-cap: "Cross-validated precision-recall curves for the hemolysis phenotype. The dotted line is the base rate: the precision of testing worked-up patients at random. Curves start at 10 patients flagged."
 #| fig-width: 6.5

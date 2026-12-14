@@ -2839,6 +2839,7 @@ vertical-align: -.125em;
 </div>
 </div>
 </div>
+<p>I also plotted precision against recall because hemolysis is the less common outcome, and an ROC curve can look good even when many alerts are wrong. Precision shows how often an alert would be right, which matters most to the clinicians who receive it.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Precision (PPV) and recall (sensitivity) at every possible threshold</span></span>
 <span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>pr_of <span class="ot">&lt;-</span> <span class="cf">function</span>(p, m) {</span>
